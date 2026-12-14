@@ -1,0 +1,6 @@
+{
+  "name": "Praat Studio",
+  "description": "Precision acoustic phonetics, speech analysis, synthesis, TextGrid annotation, live microphone spectrogram/pitch monitor, and Praat scripting studio for Android powered by C++ NDK.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

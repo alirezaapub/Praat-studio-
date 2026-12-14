@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Praat Studio</string>
+    <string name="tab_objects">Objects</string>
+    <string name="tab_editor">Editor</string>
+    <string name="tab_live_mic">Live Mic</string>
+    <string name="tab_picture">Picture</string>
+    <string name="tab_script">Script</string>
+    <string name="cd_record_mic">Record or monitor microphone</string>
+    <string name="cd_open_file">Open audio or TextGrid file</string>
+    <string name="cd_toggle_theme">Toggle dark or light laboratory theme</string>
+    <string name="cd_play_selection">Play selected audio range</string>
+    <string name="cd_play_visible">Play visible audio range</string>
+    <string name="cd_zoom_in">Zoom in time axis</string>
+    <string name="cd_zoom_out">Zoom out time axis</string>
+    <string name="cd_zoom_all">Zoom to full duration</string>
+    <string name="cd_zoom_selection">Zoom to selection</string>
+    <string name="cd_run_script">Run Praat script</string>
+    <string name="cd_export_picture">Export Praat Picture as PNG</string>
+    <string name="mic_permission_rationale">Microphone access is required for live spectrogram, pitch tracking, and recording Sound objects.</string>
+</resources>
